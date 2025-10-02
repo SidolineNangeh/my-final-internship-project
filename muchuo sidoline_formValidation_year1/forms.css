@@ -1,0 +1,140 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif; /* Fallback for Alpino Variable */
+    background-color: #F8F8F8;
+    color: #1E1E1E;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: #26AAD1;
+    padding: 2rem;
+    text-align: center;
+}
+
+header h1 {
+    color: #F8F8F8;
+    font-size: 2rem;
+}
+
+/* Form Styling */
+main {
+    flex: 1;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+form {
+    background-color: #F8F8F8;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #1E1E1E;
+    margin-bottom: 0.5rem;
+}
+
+input, select {
+    padding: 0.8rem;
+    border: 2px solid #54BE8D;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, transform 0.2s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #D72638;
+    transform: scale(1.02);
+}
+
+.phone-input {
+    display: flex;
+    gap: 0.5rem;
+}
+
+#countryCode {
+    width: 30%;
+}
+
+#telephone {
+    width: 70%;
+}
+
+.error {
+    color: #D72638;
+    font-size: 0.9rem;
+    min-height: 1.2rem;
+    display: block;
+}
+
+button {
+    background-color: #FED500;
+    color: #1E1E1E;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #F26B3B;
+    transform: scale(1.05);
+}
+
+#generatePassword {
+    margin-top: 0.5rem;
+    background-color: #54BE8D;
+}
+
+#generatePassword:hover {
+    background-color: #26AAD1;
+}
+
+/* Footer */
+footer {
+    background-color: #1E1E1E;
+    color: #F8F8F8;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+    form {
+        padding: 1rem;
+    }
+    input, select, button {
+        font-size: 0.9rem;
+    }
+    .phone-input {
+        flex-direction: column;
+    }
+    #countryCode, #telephone {
+        width: 100%;
+    }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Here</title>
+    <link rel="stylesheet" href="forms.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Register Here</h1>
+    </header>
+    <main>
+        <form id="registrationForm" novalidate>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name">
+                <span class="error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" placeholder="Enter your email">
+                <span class="error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+                <label for="telephone">Telephone</label>
+                <div class="phone-input">
+                    <select id="countryCode" name="countryCode">
+                        <option value="+1">+1 (USA)</option>
+                        <option value="+237">+237 (Cameroon)</option>
+                        <option value="+234">+234 (Nigeria)</option>
+                        <option value="+44">+44 (UK)</option>
+                        <option value="+91">+91 (India)</option>
+                        <option value="+33">+33 (France)</option>
+                        <option class="+598">+598(urugay) </option>
+                        <237></237>
+                    </select>
+                    <input type="text" id="telephone" name="telephone" placeholder="Enter phone number">
+                </div>
+                <br><br>
+                <span class="error" id="telephoneError"></span>
+            </div>
+            <div class="form-group">
+                <label for="location">Location</label>
+                <input type="text" id="location" name="location" placeholder="street, city, state, country">
+                <span class="error" id="locationError"></span>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password">
+                <span class="error" id="passwordError"></span>
+                <button type="button" id="generatePassword">Generate Password</button>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2025 Form Validation Assignment</p>
+    </footer>
+    <script src="forms.js"></script>
+</body>
+</html>
